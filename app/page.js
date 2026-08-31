@@ -181,7 +181,7 @@ export default function Home() {
     <div className="hero-links">
       <a className="primary" href="mailto:amanpatel0108@gmail.com">Email me</a>
       <a className="resume-btn" href="/Aman_Patel_Resume.pdf" download>
-        <span className="dl-icon" aria-hidden="true">↓</span> Résumé
+        <span className="dl-icon" aria-hidden="true">↓</span> Resume
       </a>
       <a href="https://linkedin.com/in/amanpatelap" target="_blank" rel="noopener">LinkedIn</a>
       <a href="tel:+917522801567">+91 75228 01567</a>
