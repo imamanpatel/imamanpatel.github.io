@@ -190,6 +190,22 @@
     font-weight:600;
   }
   .hero-links a.primary:hover{color:#0B0F1A; opacity:0.9;}
+  .hero-links a.resume-btn{
+    border-color:var(--accent-cool);
+    color:var(--accent-cool);
+    display:inline-flex; align-items:center; gap:7px;
+  }
+  .hero-links a.resume-btn:hover{
+    background:var(--accent-cool);
+    color:#0B0F1A;
+  }
+  .hero-links a.resume-btn .dl-icon{
+    display:inline-block;
+    transition:transform 0.2s ease;
+  }
+  .hero-links a.resume-btn:hover .dl-icon{
+    transform:translateY(2px);
+  }
 
   /* SECTION SHELL */
   section{padding:56px 0;}

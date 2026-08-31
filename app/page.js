@@ -180,6 +180,9 @@ export default function Home() {
     </p>
     <div className="hero-links">
       <a className="primary" href="mailto:amanpatel0108@gmail.com">Email me</a>
+      <a className="resume-btn" href="/Aman_Patel_Resume.pdf" download>
+        <span className="dl-icon" aria-hidden="true">↓</span> Résumé
+      </a>
       <a href="https://linkedin.com/in/amanpatelap" target="_blank" rel="noopener">LinkedIn</a>
       <a href="tel:+917522801567">+91 75228 01567</a>
     </div>
@@ -341,6 +344,7 @@ export default function Home() {
         <div><span className="k">email</span> <a href="mailto:amanpatel0108@gmail.com">amanpatel0108@gmail.com</a></div>
         <div><span className="k">phone</span> <a href="tel:+917522801567">+91 75228 01567</a></div>
         <div><span className="k">linkedin</span> <a href="https://linkedin.com/in/amanpatelap" target="_blank" rel="noopener">linkedin.com/in/amanpatelap</a></div>
+        <div><span className="k">résumé</span> <a href="/Aman_Patel_Resume.pdf" download>Aman_Patel_Resume.pdf ↓</a></div>
       </div>
     </div>
     <div className="foot-note">Aman Patel — built and deployed 2026</div>
